@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f6d66;
+color:white;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:60px 20px;
+}
+
+header h1{
+font-size:40px;
+color:#ffc107;
+margin-bottom:10px;
+}
+
+/* PACKAGE CARDS */
+
+.packages{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+padding:40px;
+}
+
+.card{
+background:white;
+color:black;
+width:300px;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card h2{
+padding:15px;
+color:#0f6d66;
+}
+
+.card p{
+padding:0 15px 15px 15px;
+font-size:14px;
+}
+
+.radio{
+display:block;
+padding:15px;
+font-weight:600;
+}
+
+/* FORM */
+
+.form-section{
+background:#075e54;
+padding:60px 20px;
+text-align:center;
+}
+
+.form-section h2{
+margin-bottom:30px;
+color:#ffc107;
+}
+
+.form-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+max-width:900px;
+margin:auto;
+}
+
+input,select{
+padding:12px;
+border:none;
+border-radius:5px;
+font-size:15px;
+}
+
+button{
+margin-top:30px;
+padding:15px 40px;
+background:#ffc107;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ffb300;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:40px;
+}
+
+.back{
+display:inline-block;
+margin-top:15px;
+color:#ffc107;
+text-decoration:none;
+font-weight:bold;
+}</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Travel Deals</title>
+
+<link rel="stylesheet" href="deals.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Plan Your Perfect Getaway</h1>
+<p>Select the travel experience that fits your style</p>
+
+</header>
+
+
+<section class="packages">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+
+<h2>THE BUDGET SAVVY</h2>
+
+<p>
+Perfect for backpackers and solo travelers who want adventure without spending too much.
+Includes boutique hostels, public transport passes, and curated free sightseeing spots.
+</p>
+
+<label class="radio">
+<input type="radio" name="tier" value="budget">
+Best for the wallet
+</label>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+
+<h2>THE PERFECT BALANCE</h2>
+
+<p>
+Our most popular package. Stay in comfortable 4-star hotels, enjoy guided tours,
+airport transfers and delicious breakfasts while exploring iconic destinations.
+</p>
+
+<label class="radio">
+<input type="radio" name="tier" value="premium">
+Comfort + Value
+</label>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+
+<h2>THE V.I.P EXPERIENCE</h2>
+
+<p>
+Luxury at its finest. Stay in 5-star resorts or private villas with first-class
+transportation, private guides, and a personal concierge available 24/7.
+</p>
+
+<label class="radio">
+<input type="radio" name="tier" value="vip">
+Ultimate Luxury
+</label>
+
+</div>
+
+</section>
+
+
+<section class="form-section">
+
+<h2>Fill Your Travel Details</h2>
+
+<form action="ty.html">
+
+<div class="form-grid">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="date" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="text" placeholder="Address">
+
+<select>
+
+<option>Select Destination City</option>
+<option>Delhi</option>
+<option>Mumbai</option>
+<option>Pune</option>
+<option>Nashik</option>
+<option>Jaipur</option>
+<option>Puri</option>
+<option>Vizag</option>
+<option>Vrindavan</option>
+
+</select>
+
+</div>
+
+<a href="ty.html"><button type="submit">Book My Trip</button></a>
+</form>
+
+</section>
+
+
+<footer>
+
+<p>Contact us: waghshubh90@gmail.com</p>
+
+<a class="back" href="index.html">⬅ Back to Home</a>
+
+</footer>
+
+</body>
+</html>

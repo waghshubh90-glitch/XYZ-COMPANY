@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <style>*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f6d66;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+color:white;
+text-align:center;
+}
+
+/* Container */
+
+.thankyou-container{
+background:white;
+color:black;
+padding:40px;
+border-radius:12px;
+width:400px;
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+animation:fadeIn 1s ease-in;
+}
+
+.thankyou-container img{
+width:100%;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+/* Title */
+
+.thankyou-container h1{
+color:#0f6d66;
+margin-bottom:15px;
+}
+
+/* Text */
+
+.thankyou-container p{
+font-size:15px;
+margin-bottom:10px;
+}
+
+.line{
+font-style:italic;
+color:#555;
+}
+
+/* Button */
+
+.home-btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 30px;
+background:#ffc107;
+color:black;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.home-btn:hover{
+background:#ffb300;
+}
+
+/* Animation */
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thank You</title>
+
+<link rel="stylesheet" href="thankyou.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="thankyou-container">
+
+<img src="/travle.jpeg" alt="Thank You">
+
+
+<h1>Thank You for Choosing Us! 🌍</h1>
+
+<p>
+Your travel request has been successfully submitted.
+Our team will contact you soon to plan your perfect adventure.
+</p>
+
+<p class="line">
+"Adventure awaits. Your journey begins with us."
+</p>
+
+<p class="line">
+"Travel far, travel often, and create unforgettable memories."
+</p>
+
+<a class="home-btn" href="index.html">Back to Home</a>
+
+</div>
+
+</body>
+</html>
